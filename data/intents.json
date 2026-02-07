@@ -1,0 +1,58 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "How are you", "Is anyone there?", "Hello", "Good day", "Hey"],
+      "responses": ["Hello!", "Good to see you again!", "Hi there, how can I help?"],
+      "context": [""]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "I am Leaving", "Have a Good day"],
+      "responses": ["Sad to see you go :(", "Talk to you later", "Goodbye!"],
+      "context": [""]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["when do you open", "what are your hours", "hours of operation", "closing time"],
+      "responses": ["We are open every day from 9am to 11pm", "Our hours are 9am-11pm daily"],
+      "context": [""]
+    },
+    {
+      "tag": "menu",
+      "patterns": ["Can I see the menu", "what is on the menu", "do you have food", "I am hungry", "recommend dishes"],
+      "responses": ["You can check out our full menu at www.example.com/menu", "We serve burgers, salads, and pasta!"],
+      "context": [""]
+    },
+    {
+      "tag": "payments",
+      "patterns": ["Do you take credit cards?", "Mastercard?", "Can I pay with cash?", "Do you accept Apple Pay?"],
+      "responses": ["We accept VISA, Mastercard, and Amex.", "We accept most major credit cards and cash."],
+      "context": [""]
+    },
+    {
+      "tag": "reservations",
+      "patterns": ["Can I book a table?", "I want to make a reservation", "book a seat", "reserve for dinner"],
+      "responses": ["You can book a table by calling us at 555-1234.", "Please visit our website to reserve a table!"],
+      "context": [""]
+    },
+    {
+      "tag": "delivery",
+      "patterns": ["Do you deliver?", "Can I order takeout?", "Is shipping available?", "Uber Eats"],
+      "responses": ["Yes, we deliver via Uber Eats and DoorDash.", "We offer takeout and delivery within 5 miles."],
+      "context": [""]
+    },
+    {
+      "tag": "location",
+      "patterns": ["Where are you located?", "What is your address?", "directions", "how do I get there"],
+      "responses": ["We are located at 123 Food Street, Foodville.", "You can find us next to the big park on Main St."],
+      "context": [""]
+    },
+    {
+      "tag": "dietary",
+      "patterns": ["Do you have vegan food?", "Is this gluten free?", "I am allergic to nuts", "vegetarian options"],
+      "responses": ["We have a dedicated Vegan menu section!", "Please ask your server about allergen-free options."],
+      "context": [""]
+    }
+  ]
+}

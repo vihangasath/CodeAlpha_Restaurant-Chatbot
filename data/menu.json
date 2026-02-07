@@ -1,0 +1,22 @@
+{
+  "burger": {
+    "price": "10.50", 
+    "desc": "Juicy beef patty with cheese"
+  },
+  "salad": {
+    "price": "8.00", 
+    "desc": "Fresh garden greens"
+  },
+  "pizza": {
+    "price": "12.00", 
+    "desc": "Pepperoni and cheese delight"
+  },
+  "soda": {
+    "price": "2.50", 
+    "desc": "Chilled fizzy drink"
+  },
+  "water": {
+    "price": "1.00", 
+    "desc": "Spring water"
+  }
+}

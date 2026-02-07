@@ -1,0 +1,9 @@
+{
+    "bookings": [
+        {
+            "name": "vihanga",
+            "time": "10.30pm",
+            "people": "5"
+        }
+    ]
+}
